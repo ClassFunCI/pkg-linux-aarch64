@@ -1,0 +1,40 @@
+pkgbase = linux-aarch64
+	pkgver = 6.6.8
+	pkgrel = 1
+	url = http://www.kernel.org/
+	arch = aarch64
+	license = GPL2
+	makedepends = xmlto
+	makedepends = docbook-xsl
+	makedepends = kmod
+	makedepends = inetutils
+	makedepends = bc
+	makedepends = git
+	makedepends = uboot-tools
+	makedepends = vboot-utils
+	makedepends = dtc
+	options = !strip
+	source = http://www.kernel.org/pub/linux/kernel/v6.x/linux-6.6.8.tar.xz
+	source = http://www.kernel.org/pub/linux/kernel/v6.x/patch-6.6.8.xz
+	source = config
+	source = generate_chromebook_its.sh
+	source = kernel.keyblock
+	source = kernel_data_key.vbprivk
+	source = linux.preset
+	source = 60-linux.hook
+	source = 90-linux.hook
+	md5sums = a3deb764c4f8a77ff49735d6b3057409
+	md5sums = 6d6435da410653f442b1d2bdfafcf0ce
+	md5sums = d8ed5e67dbcce23b7253e7bcafa3894a
+	md5sums = 7c97cf141750ad810235b1ad06eb9f75
+	md5sums = 61c5ff73c136ed07a7aadbf58db3d96a
+	md5sums = 584777ae88bce2c5659960151b64c7d8
+	md5sums = 41cb5fef62715ead2dd109dbea8413d6
+	md5sums = 0a5f16bfec6ad982a2f6782724cca8ba
+	md5sums = 3dc88030a8f2f5a5f97266d99b149f77
+
+pkgname = linux-aarch64
+
+pkgname = linux-aarch64-headers
+
+pkgname = linux-aarch64-chromebook
